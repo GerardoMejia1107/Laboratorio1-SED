@@ -1,0 +1,17 @@
+¿Cuál es el punto más débil de PGP?
+Una gran cantidad de comandos y opciones disponibles, ya que estos no se toman el tiempo
+para explorar y comprender los aspectos básicos de la utilidad. (GPG que implementa PGP)
+
+
+¿Cuándo es conveniente utilizar solamente cifrado simétrico?
+Cuando se trabaja con muchos datos, y se necesita validar la identificación o intercambiar claves de forma segura. Aunque la seguridad va a depender de que tan buena sea la clave que los participantes 
+intercambien.
+
+
+¿En qué consiste el ciclo de vida del desarrollo de software seguro (etapa por etapa)?
+El ciclo de vida del desarrollo consiste de 5 etapas:
+1. Planning -> define los requerimientos del sistema y recursos a usar.
+2. Design -> en base a los requerimientos se empiezan a montar los primeros bocetos de arquitectura para el sistema.
+3. Development -> deployar en entornos de producción.
+4. Testing -> se hacen pruebas para verificar el cumplimiento de los requerimientos.
+5. Release -> se publica (dependiendo la versión) el sistema completado y puesta a disposición para el cliente.
